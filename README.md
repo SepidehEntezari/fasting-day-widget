@@ -66,3 +66,9 @@ or a dietitian.
 ## License
 
 MIT
+
+## What this plugin does and doesn't do
+
+It contains one skill and one widget template: no hooks, no MCP servers, no scripts,
+no package installs and no network requests. Your plan stays in your conversation with
+Claude and in the widget you build.

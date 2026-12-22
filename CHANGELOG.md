@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Plugin folder now has its own README and LICENSE, and an icon, for the Claude plugin directory.
+- README says what the plugin runs and sends (nothing beyond the skill and template).
+
 ## 0.1.0
 
 - First release: a skill that asks for your eating window, daily steps, sleep times and quick-add calories, then fills the widget template.

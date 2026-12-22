@@ -1,12 +1,13 @@
 {
   "name": "fasting-day-widget",
   "displayName": "Fasting Day Widget",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Build an iPhone widget for your fasting window, daily plan and an optional calorie counter",
   "author": {
     "name": "fasting-day-widget contributors"
   },
   "repository": "https://github.com/SepidehEntezari/fasting-day-widget",
   "license": "MIT",
-  "keywords": ["widget", "iphone", "fasting", "intermittent-fasting", "routine", "calories"]
+  "keywords": ["widget", "iphone", "fasting", "intermittent-fasting", "routine", "calories"],
+  "icon": "./.claude-plugin/icon.png"
 }
