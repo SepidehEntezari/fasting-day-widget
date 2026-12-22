@@ -1,7 +1,8 @@
-# Fasting Day Widget
+# Fasting & Calorie Tracker
 
-A Claude plugin that builds your own iPhone or iPad widget for intermittent fasting
-and your daily plan.
+A Claude plugin that builds your own **intermittent fasting timer**, **calorie tracker**
+and **daily routine** planner as an **iPhone widget** (Home Screen and Lock Screen).
+Works for 16:8, 18:6 and any eating window that fits in one day.
 
 The widget shows:
 

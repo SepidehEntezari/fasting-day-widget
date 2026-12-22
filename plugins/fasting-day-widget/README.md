@@ -1,6 +1,8 @@
-# Fasting Day Widget
+# Fasting & Calorie Tracker
 
-Build your own iPhone or iPad widget for intermittent fasting and your daily plan.
+An **intermittent fasting timer**, **calorie tracker** and **daily routine** planner, as a
+Home Screen and Lock Screen **iPhone widget**. Works for 16:8, 18:6 and any eating
+window that fits in one day.
 
 Tell Claude when your eating window opens and closes, the steps of your day (meals,
 workouts, wind-down, sleep) and, if you like, a few quick-add calorie buttons. Claude

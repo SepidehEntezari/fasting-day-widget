@@ -1,6 +1,6 @@
 ---
 name: fasting-day-widget
-description: Build a personal iPhone or iPad widget that shows the person's fasting or eating window with a countdown, the step of their day they are on, what comes next, and an optional tap-to-add calorie counter. Use when someone wants a fasting widget, an intermittent fasting timer, or a daily routine or meal-plan widget for their Home Screen or Lock Screen.
+description: Fasting & Calorie Tracker. Build a personal iPhone or iPad widget (intermittent fasting timer, calorie tracker, daily routine) that shows the person's fasting or eating window with a countdown, the step of their day they are on, what comes next, and an optional tap-to-add calorie counter. Use when someone wants a fasting widget, an intermittent fasting timer, or a daily routine or meal-plan widget for their Home Screen or Lock Screen.
 ---
 
 # Fasting Day widget

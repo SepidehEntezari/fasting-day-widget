@@ -1,6 +1,6 @@
 {
   "name": "fasting-day-widget",
-  "description": "A Claude plugin for building your own iPhone fasting and daily-plan widget",
+  "description": "Fasting & Calorie Tracker: an intermittent fasting and calorie tracker iPhone widget, built by Claude",
   "owner": {
     "name": "fasting-day-widget contributors"
   },
@@ -8,7 +8,7 @@
     {
       "name": "fasting-day-widget",
       "source": "./plugins/fasting-day-widget",
-      "description": "Build an iPhone widget for your fasting window, daily plan and an optional calorie counter"
+      "description": "Intermittent fasting timer and calorie tracker as an iPhone widget: your fasting window, countdown, daily routine and today's calories"
     }
   ]
 }
