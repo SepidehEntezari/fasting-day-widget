@@ -44,9 +44,9 @@ Or turn on auto-update: open `/plugin`, go to **Marketplaces**, pick
 
 ## Edit the template by hand
 
-The template is at
-`plugins/fasting-day-widget/skills/fasting-day-widget/template/widget.js`.
-Only the **PLAN** section at the top needs changing:
+The template is the code block in
+`plugins/fasting-day-widget/skills/fasting-day-widget/template.md`. Copy it into a file
+named `widget.js`. Only the **PLAN** section at the top needs changing:
 
 | Setting | What it is |
 | --- | --- |

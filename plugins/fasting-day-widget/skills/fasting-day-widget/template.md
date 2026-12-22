@@ -1,3 +1,8 @@
+# Widget template
+
+The widget code for the Claude app on iPhone and iPad. Copy the code block below into a file named `widget.js`, then change only the PLAN section at the top.
+
+```js
 // Fasting Day widget: template for the Claude app's iPhone / iPad widgets.
 // Shows whether you are fasting or in your eating window, a countdown, the step of
 // your day you are on, what comes next, and an optional tap-to-add calorie counter.
@@ -298,3 +303,4 @@ widget = {
     },
   },
 };
+```

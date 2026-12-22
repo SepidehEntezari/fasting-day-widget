@@ -5,9 +5,9 @@ description: Build a personal iPhone or iPad widget that shows the person's fast
 
 # Fasting Day widget
 
-This skill turns one person's schedule into a widget. The widget code lives in
-`template/widget.js`, next to this file. Only its PLAN section changes from person to
-person; leave the code under `END OF PLAN` alone unless the person asks for a new feature.
+This skill turns one person's schedule into a widget. The widget code is the code block in
+`template.md`, next to this file. Only its PLAN section changes from person to person;
+leave the code under `END OF PLAN` alone unless the person asks for a new feature.
 
 ## 1. Ask for their plan
 
@@ -38,7 +38,8 @@ Use their words for step names. Do not add steps they did not mention.
 
 ## 3. Fill in the template
 
-Copy `template/widget.js` and edit only the PLAN section:
+Copy the code block from `template.md` into a file named `widget.js` and edit only the
+PLAN section:
 
 - `EAT_START`, `EAT_END`: hours as 24-hour numbers (`19.5` is 7:30 PM).
 - `WEEKEND_MORNINGS`, `LATE_NIGHTS`: day numbers, 0 = Sunday to 6 = Saturday.

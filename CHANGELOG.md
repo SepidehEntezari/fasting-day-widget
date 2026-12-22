@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- The widget template is now a Markdown file in the skill (`template.md`) instead of a `.js` file, as the Claude plugin directory asks.
+
 ## 0.1.1
 
 - Plugin folder now has its own README and LICENSE, and an icon, for the Claude plugin directory.

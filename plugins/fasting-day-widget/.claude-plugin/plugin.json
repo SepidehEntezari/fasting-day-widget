@@ -1,7 +1,7 @@
 {
   "name": "fasting-day-widget",
   "displayName": "Fasting Day Widget",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Build an iPhone widget for your fasting window, daily plan and an optional calorie counter",
   "author": {
     "name": "fasting-day-widget contributors"
