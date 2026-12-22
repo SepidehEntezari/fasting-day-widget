@@ -1,0 +1,14 @@
+{
+  "name": "fasting-day-widget",
+  "description": "A Claude plugin for building your own iPhone fasting and daily-plan widget",
+  "owner": {
+    "name": "fasting-day-widget contributors"
+  },
+  "plugins": [
+    {
+      "name": "fasting-day-widget",
+      "source": "./plugins/fasting-day-widget",
+      "description": "Build an iPhone widget for your fasting window, daily plan and an optional calorie counter"
+    }
+  ]
+}
